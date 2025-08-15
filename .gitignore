@@ -1,0 +1,12 @@
+#logs
+**logs/
+
+#lock
+**.lock
+.python-version
+
+
+#cache
+**pycache**
+*.pyc
+*.pyo
